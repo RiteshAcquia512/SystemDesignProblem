@@ -1,0 +1,3 @@
+[Fri Jul 11 16:19:20 IST 2025] DEBUG: This is a debug message
+[Fri Jul 11 16:19:20 IST 2025] INFO: This is an info message
+[Fri Jul 11 16:19:20 IST 2025] WARN: This is a warning message

@@ -1,0 +1,13 @@
+package org.example.MementoPattern;
+
+public class EditorMemento {
+    private final String context;
+
+    public EditorMemento(String context) {
+        this.context = context;
+    }
+
+    public String getContext() {
+        return context;
+    }
+}
